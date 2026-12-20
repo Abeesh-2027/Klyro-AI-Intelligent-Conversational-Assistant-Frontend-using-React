@@ -34,7 +34,6 @@ The application includes a login page, interactive chat workspace, conversation 
 | CSS3 | Styling and responsive design |
 | React Hooks | State management |
 | React Router | Navigation |
-| GPT OSS 120B | AI model |
 | Web Speech API | Voice input |
 | Git & GitHub | Version control |
 | Visual Studio Code | Code editor |
